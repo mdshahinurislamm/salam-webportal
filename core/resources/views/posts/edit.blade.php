@@ -31,8 +31,8 @@
                     <div class="form-group">
                         <label class="form-label" for="type">Age Group</label>
                         <select id="type" name="type" class="form-control-pro">
-                            <option value="group_a" {{ old('type', $post->type) === 'group_a' ? 'selected' : '' }}>Group A</option>
-                            <option value="group_b" {{ old('type', $post->type) === 'group_b' ? 'selected' : '' }}>Group B</option>
+                            <option value="group_a" {{ old('type', $post->type) === 'group_a' ? 'selected' : '' }}>Ages 4–8</option>
+                            <option value="group_b" {{ old('type', $post->type) === 'group_b' ? 'selected' : '' }}>Ages 12–16</option>
                         </select>
                     </div>
 

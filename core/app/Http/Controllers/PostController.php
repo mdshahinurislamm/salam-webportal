@@ -31,7 +31,7 @@ class PostController extends Controller
         $validated = $request->validate([
             'title'        => 'required|string|max:255',
             'languages'      => 'required|string',
-            'image'        => 'nullable|file|mimes:pdf|max:5120', // Changed 'image' to 'file', restricted to pdf, raised max size to 5MB
+            'image'        => 'nullable|file|mimes:pdf|max:204800', // Changed 'image' to 'file', restricted to pdf, raised max size to 5MB
             'type'         => 'nullable|string|max:50',
             'is_published' => 'boolean',
         ]);
@@ -73,7 +73,7 @@ class PostController extends Controller
         $validated = $request->validate([
             'title'        => 'required|string|max:255',
             'languages'      => 'required|string',
-            'image'        => 'nullable|file|mimes:pdf|max:5120', // Changed to file and mimes:pdf
+            'image'        => 'nullable|file|mimes:pdf|max:204800', // Changed to file and mimes:pdf
             'type'         => 'nullable|string|max:50',
             'is_published' => 'boolean',
         ]);

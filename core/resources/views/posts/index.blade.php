@@ -35,7 +35,7 @@
                         </div>
                     </td>
                     <td>
-                        <span class="badge-pro badge-blue">{{ $post->type ?? 'N/A' }}</span>
+                        <span class="badge-pro badge-blue">{{ $post->type == 'group_a' ? 'Ages 4–8':'Ages 12–16' }}</span>
                     </td>
                     <td style="color: var(--muted); font-size: 13px;">
                         {{ ucfirst($post->languages ?? '—') }}

@@ -7,11 +7,18 @@ use App\Http\Controllers\PostController;
 use App\Http\Controllers\BannerController;
 use App\Http\Controllers\UserController;
 use Illuminate\Support\Facades\Artisan;
+use App\Http\Controllers\LegalController;
 
 Route::get('/', function () {
     return redirect()->route('dashboard');
 });
 
+
+// Public legal pages (required by Google Play)
+Route::get('/privacy-policy', [LegalController::class, 'privacy'])->name('legal.privacy');
+Route::get('/terms-of-service', [LegalController::class, 'terms'])->name('legal.terms');
+Route::get('/delete-account', [LegalController::class, 'deleteAccountPage'])->name('legal.delete');
+Route::post('/delete-account', [LegalController::class, 'deleteAccount'])->middleware('throttle:5,1')->name('legal.delete.submit');
 
 //login registration
 Route::get('/register', [AuthController::class, 'showRegisterForm'])->middleware('guest')->name('register');

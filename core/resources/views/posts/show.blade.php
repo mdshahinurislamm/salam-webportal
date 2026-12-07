@@ -14,7 +14,7 @@
             <span>{{ $post->created_at->format('d M Y') }}</span>
             @if($post->type)
                 <span style="color: var(--border);">|</span>
-                <span class="badge-pro badge-blue">{{ $post->type }}</span>
+                <span class="badge-pro badge-blue">{{ $post->type == 'group_a' ? 'Ages 4–8':'Ages 12–16' }}</span>
             @endif
             @if($post->languages)
                 <span class="badge-pro badge-gray">{{ ucfirst($post->languages) }}</span>

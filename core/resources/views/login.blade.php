@@ -52,10 +52,10 @@
             </div>
 
             <div class="form-group">
-                <label class="check-row">
-                    <input type="checkbox" name="remember" value="1">
-                    <span>Keep me signed in</span>
-                </label>
+                <!--<label class="check-row">-->
+                <!--    <input type="checkbox" name="remember" value="1">-->
+                <!--    <span>Keep me signed in</span>-->
+                <!--</label>-->
             </div>
 
             <button type="submit" class="btn-pro btn-primary-pro" style="width: 100%; justify-content: center; padding: 11px;">

@@ -250,6 +250,7 @@ class AuthController extends Controller
         //validation
         $validation = $this->validate($request, [
             'first_name' => 'required',
+            'last_name' => 'required',
             'email' => 'required|email',
             'password' => 'required|min:6',
             'role' => ''
@@ -263,7 +264,7 @@ class AuthController extends Controller
             'email' => strtolower($request->input('email')),
             'password' => bcrypt($request->input('password')),
             'role' => '0',         
-            'last_name' => '-',
+            'last_name' => $request->input('last_name'),
             'age' => $request->input('age'),
             'country' => $request->input('country'),
             'otp' => $otp,
